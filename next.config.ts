@@ -40,6 +40,8 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     return [
+      // 76 GARAGE (GSWF) — тусдаа статик сайт, public/sample/index.html
+      { source: "/sample", destination: "/sample/index.html" },
       { source: "/policy", destination: "/policy.html" },
       { source: "/privacy-policy", destination: "/policy.html" },
       { source: "/privacy", destination: "/policy.html" },
